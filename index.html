@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">MyPortfolio</h2>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section id="home" class="home">
+    <div class="home-content glass">
+      <h1>Hello, I'm <span class="highlight">Your Name</span></h1>
+      <p>A Passionate Web Developer & Designer</p>
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container glass">
+      <img src="https://i.imgur.com/4ZQZ4Qh.png" class="profile-img" alt="profile">
+      <p>
+        I'm a creative web developer skilled in building modern and responsive websites.
+        I love combining clean UI with smooth functionality. This portfolio showcases my work and skills.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+      <div class="skill-bar">
+        <span>HTML</span>
+        <div class="bar"><div class="progress" data-width="90%"></div></div>
+      </div>
+
+      <div class="skill-bar">
+        <span>CSS</span>
+        <div class="bar"><div class="progress" data-width="85%"></div></div>
+      </div>
+
+      <div class="skill-bar">
+        <span>JavaScript</span>
+        <div class="bar"><div class="progress" data-width="75%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="project-grid">
+
+      <div class="project-card glass">
+        <h3>Project One</h3>
+        <p>A beautiful landing page using modern UI.</p>
+      </div>
+
+      <div class="project-card glass">
+        <h3>Project Two</h3>
+        <p>A fully responsive dashboard interface.</p>
+      </div>
+
+      <div class="project-card glass">
+        <h3>Project Three</h3>
+        <p>Interactive JavaScript application.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-container glass">
+      <p>Email: <strong>yourmail@example.com</strong></p>
+      <p>Phone: <strong>+91 9876543210</strong></p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
